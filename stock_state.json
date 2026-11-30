@@ -26,19 +26,19 @@
   "https://iranzaminpetshop.com/product/hills-sterlised-salmon/": {
     "1500gr": {
       "stock": true,
-      "price": 9870000.0
+      "price": 10370000.0
     },
     "10%da%a9%db%8c%d9%84%d9%88%da%af%d8%b1%d9%85%d9%85%d8%ae%d8%af%d9%88%d8%b4": {
       "stock": true,
-      "price": 39870000.0
+      "price": 41870000.0
     },
     "3-%da%a9%db%8c%d9%84%d9%88%da%af%d8%b1%d9%85": {
       "stock": true,
-      "price": 14850000.0
+      "price": 15600000.0
     },
     "%db%b1-%db%b5-%da%a9%db%8c%d9%84%d9%88%da%af%d8%b1%d9%85-%d9%85%d8%ae%d8%af%d9%88%d8%b4": {
       "stock": true,
-      "price": 9140000.0
+      "price": 9600000.0
     }
   },
   "https://iranzaminpetshop.com/product/royal-canin-anallergenic-dog/": {
@@ -120,7 +120,7 @@
   "https://iranzaminpetshop.com/product/royal-canin-yorkshire-terrier-adult/": {
     "%db%b1-%db%b5-%da%a9%db%8c%d9%84%d9%88%da%af%d8%b1%d9%85-%d9%85%d8%ae%d8%af%d9%88%d8%b4": {
       "stock": true,
-      "price": 6900000.0
+      "price": 7250000.0
     }
   },
   "https://iranzaminpetshop.com/product/royal-canin-renal-2/": {
@@ -344,21 +344,21 @@
   "https://iranzaminpetshop.com/product/royal-canin-cardiac/": {
     "%db%b2-%da%a9%db%8c%d9%84%d9%88%da%af%d8%b1%d9%85": {
       "stock": true,
-      "price": 11540000.0
+      "price": 12120000.0
     },
     "7-5%da%a9%db%8c%d9%84%d9%88%da%af%d8%b1%d9%85": {
       "stock": false,
-      "price": 27980000.0
+      "price": 29380000.0
     }
   },
   "https://iranzaminpetshop.com/product/royal-canin-mini-sterilised/": {
     "3-%da%a9%db%8c%d9%84%d9%88%da%af%d8%b1%d9%85": {
       "stock": true,
-      "price": 14390000.0
+      "price": 15110000.0
     },
     "8": {
       "stock": false,
-      "price": 15170000.0
+      "price": 15930000.0
     }
   },
   "https://iranzaminpetshop.com/product/royal-canin-shih-tzu-adult/": {
@@ -376,11 +376,11 @@
   "https://iranzaminpetshop.com/product/royal-canin-pomeranian-adult-2/": {
     "3-%da%a9%db%8c%d9%84%d9%88%da%af%d8%b1%d9%85": {
       "stock": false,
-      "price": 13545000.0
+      "price": 14230000.0
     },
     "1-5-%da%a9%db%8c%d9%84%d9%88%da%af%d8%b1%d9%85": {
       "stock": true,
-      "price": 7300000.0
+      "price": 7670000.0
     }
   },
   "https://iranzaminpetshop.com/product/royal-canin-mini-adult/": {
@@ -588,7 +588,7 @@
   "https://iranzaminpetshop.com/product/royal-canin-british-kitten/": {
     "%db%b2-%da%a9%db%8c%d9%84%d9%88%da%af%d8%b1%d9%85": {
       "stock": false,
-      "price": 11590000.0
+      "price": 12170000.0
     },
     "%db%b1%db%b0-%da%a9%db%8c%d9%84%d9%88%da%af%d8%b1%d9%85": {
       "stock": false,
@@ -598,27 +598,27 @@
   "https://iranzaminpetshop.com/product/royal-canin-persian-adult/": {
     "4%da%a9%db%8c%d9%84%d9%88%da%af%d8%b1%d9%85%d9%85%d8%ae%d8%af%d9%88%d8%b4": {
       "stock": false,
-      "price": 19190000.0
+      "price": 20150000.0
     },
     "400": {
       "stock": false,
-      "price": 2280000.0
+      "price": 2400000.0
     },
     "%db%b1%da%a9%db%8c%d9%84%d9%88%da%af%d8%b1%d9%85-%d9%81%d9%84%d9%87": {
       "stock": false,
-      "price": 4850000.0
+      "price": 5100000.0
     },
     "%db%b2-%da%a9%db%8c%d9%84%d9%88%da%af%d8%b1%d9%85": {
       "stock": true,
-      "price": 10750000.0
+      "price": 11290000.0
     },
     "%db%b4-%da%a9%db%8c%d9%84%d9%88%da%af%d8%b1%d9%85": {
       "stock": true,
-      "price": 20870000.0
+      "price": 21920000.0
     },
     "%db%b1%db%b0-%da%a9%db%8c%d9%84%d9%88%da%af%d8%b1%d9%85": {
       "stock": false,
-      "price": 47700000.0
+      "price": 50090000.0
     }
   },
   "https://iranzaminpetshop.com/product/royal-canin-hair-skin/": {
@@ -1354,7 +1354,7 @@
   "https://iranzaminpetshop.com/product/monge-hepatic/": {
     "(whole product)": {
       "stock": true,
-      "price": 13480000.0
+      "price": 203000019960000.0
     }
   },
   "https://iranzaminpetshop.com/product/monge-hepatic-2/": {
