@@ -5,7 +5,7 @@
       "price": 7910000.0
     },
     "3-5-%da%a9%db%8c%d9%84%d9%88%da%af%d8%b1%d9%85": {
-      "stock": true,
+      "stock": false,
       "price": 17400000.0
     }
   },
@@ -28,17 +28,9 @@
       "stock": true,
       "price": 10370000.0
     },
-    "10%da%a9%db%8c%d9%84%d9%88%da%af%d8%b1%d9%85%d9%85%d8%ae%d8%af%d9%88%d8%b4": {
-      "stock": true,
-      "price": 41870000.0
-    },
     "3-%da%a9%db%8c%d9%84%d9%88%da%af%d8%b1%d9%85": {
       "stock": true,
       "price": 15600000.0
-    },
-    "%db%b1-%db%b5-%da%a9%db%8c%d9%84%d9%88%da%af%d8%b1%d9%85-%d9%85%d8%ae%d8%af%d9%88%d8%b4": {
-      "stock": true,
-      "price": 9600000.0
     }
   },
   "https://iranzaminpetshop.com/product/royal-canin-anallergenic-dog/": {
@@ -267,7 +259,7 @@
       "price": 5930000.0
     },
     "85%da%af%d8%b1%d9%85": {
-      "stock": true,
+      "stock": false,
       "price": 530000.0
     }
   },
@@ -387,7 +379,7 @@
       "price": 14230000.0
     },
     "1-5-%da%a9%db%8c%d9%84%d9%88%da%af%d8%b1%d9%85": {
-      "stock": true,
+      "stock": false,
       "price": 7670000.0
     }
   },
@@ -439,7 +431,7 @@
   },
   "https://iranzaminpetshop.com/product/royal-canin-renal/": {
     "%db%b2-%da%a9%db%8c%d9%84%d9%88%da%af%d8%b1%d9%85": {
-      "stock": true,
+      "stock": false,
       "price": 13970000.0
     },
     "%db%b4-%da%a9%db%8c%d9%84%d9%88%da%af%d8%b1%d9%85": {
@@ -529,7 +521,7 @@
   },
   "https://iranzaminpetshop.com/product/royal-canin-regular-fit/": {
     "400": {
-      "stock": true,
+      "stock": false,
       "price": 2000000.0
     },
     "%db%b1%da%a9%db%8c%d9%84%d9%88%da%af%d8%b1%d9%85-%d9%81%d9%84%d9%87": {
@@ -727,7 +719,7 @@
       "price": 9510000.0
     },
     "1-5-%da%a9%db%8c%d9%84%d9%88%da%af%d8%b1%d9%85": {
-      "stock": true,
+      "stock": false,
       "price": 10060000.0
     }
   },
@@ -853,16 +845,12 @@
   },
   "https://iranzaminpetshop.com/product/hills-kidney-care-k-d-3/": {
     "1500gr": {
-      "stock": true,
+      "stock": false,
       "price": 10060000.0
     },
     "3-%da%a9%db%8c%d9%84%d9%88%da%af%d8%b1%d9%85": {
-      "stock": false,
+      "stock": true,
       "price": 17690000.0
-    },
-    "%db%b1-%db%b5-%da%a9%db%8c%d9%84%d9%88%da%af%d8%b1%d9%85-%d9%85%d8%ae%d8%af%d9%88%d8%b4": {
-      "stock": false,
-      "price": 9310000.0
     }
   },
   "https://iranzaminpetshop.com/product/hills-digestive-care-i-d-2/": {
@@ -936,7 +924,7 @@
   "https://iranzaminpetshop.com/product/%d9%be%d9%88%da%86-%da%af%d8%b1%d8%a8%d9%87-%d9%87%db%8c%d9%84%d8%b2-hills-kidney-care-k-d-salmon/": {
     "(whole product)": {
       "stock": false,
-      "price": 4700004700000.0
+      "price": 570000.0
     }
   },
   "https://iranzaminpetshop.com/product/hills-urinary-care-multicare-c-d/": {
@@ -1005,14 +993,14 @@
       "price": 7510000.0
     },
     "%db%b1-%da%a9%db%8c%d9%84%d9%88%da%af%d8%b1%d9%85-%d9%81%d9%84%d9%87": {
-      "stock": false,
-      "price": 1290000.0
+      "stock": true,
+      "price": 1850000.0
     }
   },
   "https://iranzaminpetshop.com/product/happy-cat-minkas-sterilised-adult/": {
     "%db%b1%da%a9%db%8c%d9%84%d9%88%da%af%d8%b1%d9%85-%d9%81%d9%84%d9%87": {
-      "stock": false,
-      "price": 1290000.0
+      "stock": true,
+      "price": 1850000.0
     },
     "%db%b1%db%b0-%da%a9%db%8c%d9%84%d9%88%da%af%d8%b1%d9%85": {
       "stock": false,
@@ -1025,8 +1013,8 @@
       "price": 7510000.0
     },
     "%db%b1%da%a9%db%8c%d9%84%d9%88%da%af%d8%b1%d9%85-%d9%81%d9%84%d9%87": {
-      "stock": false,
-      "price": 1290000.0
+      "stock": true,
+      "price": 1850000.0
     }
   },
   "https://iranzaminpetshop.com/product/%d8%ba%d8%b0%d8%a7%db%8c-%d8%ae%d8%b4%da%a9-%d8%b3%da%af-%d9%87%d9%be%db%8c-%d8%af%d8%a7%da%af-%d8%b3%d9%86%d8%b3%db%8c%d8%a8%d9%84-%d8%ac%d9%88%d9%86%db%8c%d9%88%d8%b1-%d8%a8%d8%b1%d9%87-%d9%88/": {
@@ -1065,8 +1053,8 @@
   },
   "https://iranzaminpetshop.com/product/happy-cat-minkas-urinary-care/": {
     "%db%b1%da%a9%db%8c%d9%84%d9%88%da%af%d8%b1%d9%85-%d9%81%d9%84%d9%87": {
-      "stock": false,
-      "price": 1290000.0
+      "stock": true,
+      "price": 1850000.0
     },
     "%db%b1%db%b0-%da%a9%db%8c%d9%84%d9%88%da%af%d8%b1%d9%85": {
       "stock": false,
