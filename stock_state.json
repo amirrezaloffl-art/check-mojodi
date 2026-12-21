@@ -29,7 +29,7 @@
       "price": 10370000.0
     },
     "3-%da%a9%db%8c%d9%84%d9%88%da%af%d8%b1%d9%85": {
-      "stock": true,
+      "stock": false,
       "price": 15600000.0
     }
   },
@@ -1323,7 +1323,7 @@
       "price": 1030000.0
     },
     "%db%b1-%da%a9%db%8c%d9%84%d9%88%da%af%d8%b1%d9%85-%d9%81%d9%84%d9%87": {
-      "stock": true,
+      "stock": false,
       "price": 1320000.0
     }
   },
@@ -1348,13 +1348,13 @@
   "https://iranzaminpetshop.com/product/proplan-liveclear-sterilised-senior-turkey/": {
     "(whole product)": {
       "stock": false,
-      "price": 13200000.0
+      "price": 8190000.0
     }
   },
   "https://iranzaminpetshop.com/product/monge-hepatic/": {
     "(whole product)": {
       "stock": true,
-      "price": 13200000.0
+      "price": 8190000.0
     }
   },
   "https://iranzaminpetshop.com/product/monge-hepatic-2/": {
@@ -1386,7 +1386,7 @@
   "https://iranzaminpetshop.com/product/proplan-live-clear-kitten-turkey/": {
     "(whole product)": {
       "stock": false,
-      "price": 13200000.0
+      "price": 8190000.0
     }
   },
   "https://iranzaminpetshop.com/product/dreamies-mix-beef-cheese/": {
