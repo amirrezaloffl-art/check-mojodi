@@ -1406,5 +1406,19 @@
       "stock": true,
       "price": null
     }
+  },
+  "https://iranzaminpetshop.com/product/josera-kitten/": {
+    "%db%b1%db%b0-%da%a9%db%8c%d9%84%d9%88%db%8c%db%8c": {
+      "stock": false,
+      "price": 19520000.0
+    },
+    "%db%b1-%da%a9%db%8c%d9%84%d9%88%da%af%d8%b1%d9%85-%d9%81%d9%84%d9%87": {
+      "stock": true,
+      "price": 2030000.0
+    },
+    "%db%b2-%da%a9%db%8c%d9%84%d9%88%da%af%d8%b1%d9%85": {
+      "stock": false,
+      "price": 4620000.0
+    }
   }
 }
