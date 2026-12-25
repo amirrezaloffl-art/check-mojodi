@@ -63,7 +63,7 @@
   },
   "https://iranzaminpetshop.com/product/royal-canin-kitten-sterilised/": {
     "%db%b2-%da%a9%db%8c%d9%84%d9%88%da%af%d8%b1%d9%85": {
-      "stock": false,
+      "stock": true,
       "price": 9880000.0
     },
     "3-5-%da%a9%db%8c%d9%84%d9%88%da%af%d8%b1%d9%85": {
@@ -79,7 +79,7 @@
   },
   "https://iranzaminpetshop.com/product/royal-canin-mini-adult-8/": {
     "%db%b2-%da%a9%db%8c%d9%84%d9%88%da%af%d8%b1%d9%85": {
-      "stock": true,
+      "stock": false,
       "price": 9130000.0
     }
   },
@@ -710,7 +710,7 @@
   "https://iranzaminpetshop.com/product/hills-kidney-care/": {
     "(whole product)": {
       "stock": false,
-      "price": 1320000.0
+      "price": 560000.0
     }
   },
   "https://iranzaminpetshop.com/product/hills-urinary-care-c-d-2/": {
@@ -924,7 +924,7 @@
   "https://iranzaminpetshop.com/product/%d9%be%d9%88%da%86-%da%af%d8%b1%d8%a8%d9%87-%d9%87%db%8c%d9%84%d8%b2-hills-kidney-care-k-d-salmon/": {
     "(whole product)": {
       "stock": false,
-      "price": 570000.0
+      "price": 415000.0
     }
   },
   "https://iranzaminpetshop.com/product/hills-urinary-care-multicare-c-d/": {
@@ -1348,13 +1348,13 @@
   "https://iranzaminpetshop.com/product/proplan-liveclear-sterilised-senior-turkey/": {
     "(whole product)": {
       "stock": false,
-      "price": 14160000.0
+      "price": 13200000.0
     }
   },
   "https://iranzaminpetshop.com/product/monge-hepatic/": {
     "(whole product)": {
       "stock": true,
-      "price": 14160000.0
+      "price": 13200000.0
     }
   },
   "https://iranzaminpetshop.com/product/monge-hepatic-2/": {
@@ -1386,7 +1386,7 @@
   "https://iranzaminpetshop.com/product/proplan-live-clear-kitten-turkey/": {
     "(whole product)": {
       "stock": false,
-      "price": 14160000.0
+      "price": 13200000.0
     }
   },
   "https://iranzaminpetshop.com/product/dreamies-mix-beef-cheese/": {
