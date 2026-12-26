@@ -5,7 +5,7 @@
       "price": 7910000.0
     },
     "3-5-%da%a9%db%8c%d9%84%d9%88%da%af%d8%b1%d9%85": {
-      "stock": false,
+      "stock": true,
       "price": 17400000.0
     }
   },
@@ -57,7 +57,7 @@
       "price": 19000000.0
     },
     "%db%b1%db%b0-%da%a9%db%8c%d9%84%d9%88%da%af%d8%b1%d9%85": {
-      "stock": false,
+      "stock": true,
       "price": 43370000.0
     }
   },
@@ -79,7 +79,7 @@
   },
   "https://iranzaminpetshop.com/product/royal-canin-mini-adult-8/": {
     "%db%b2-%da%a9%db%8c%d9%84%d9%88%da%af%d8%b1%d9%85": {
-      "stock": false,
+      "stock": true,
       "price": 9130000.0
     }
   },
@@ -299,7 +299,7 @@
       "price": 6040000.0
     },
     "85%da%af%d8%b1%d9%85": {
-      "stock": false,
+      "stock": true,
       "price": 520000.0
     }
   },
@@ -421,7 +421,7 @@
   },
   "https://iranzaminpetshop.com/product/royal-canin-hepatic/": {
     "%db%b2-%da%a9%db%8c%d9%84%d9%88%da%af%d8%b1%d9%85": {
-      "stock": false,
+      "stock": true,
       "price": 13500000.0
     },
     "4": {
@@ -441,7 +441,7 @@
   },
   "https://iranzaminpetshop.com/product/royal-canin-light-weight-care/": {
     "1-5-%da%a9%db%8c%d9%84%d9%88%da%af%d8%b1%d9%85": {
-      "stock": false,
+      "stock": true,
       "price": 9630000.0
     },
     "%db%b1-%da%a9%db%8c%d9%84%d9%88%da%af%d8%b1%d9%85-%d9%81%d9%84%d9%87": {
