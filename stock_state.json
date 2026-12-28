@@ -1420,5 +1420,45 @@
       "stock": false,
       "price": 4620000.0
     }
+  },
+  "https://iranzaminpetshop.com/product/vet-expert-renal-vet/": {
+    "%d9%82%d9%88%d8%b7%db%8c-%da%a9%d9%be%d8%b3%d9%88%d9%84-60-%d8%b9%d8%af%d8%af%db%8c": {
+      "stock": true,
+      "price": 10520000.0
+    }
+  },
+  "https://iranzaminpetshop.com/product/vet-expert-vetoskin/": {
+    "%d9%82%d9%88%d8%b7%db%8c-%da%a9%d9%be%d8%b3%d9%88%d9%84-90%d8%b9%d8%af%d8%af%db%8c": {
+      "stock": true,
+      "price": 9310000.0
+    }
+  },
+  "https://iranzaminpetshop.com/product/vet-expert-urinovet-cat-dilution/": {
+    "%d9%82%d9%88%d8%b7%db%8c-%da%a9%d9%be%d8%b3%d9%88%d9%84-45-%d8%b9%d8%af%d8%af%db%8c": {
+      "stock": true,
+      "price": 9870000.0
+    }
+  },
+  "https://iranzaminpetshop.com/product/vet-expert-hepatiale-forte-advanced/": {
+    "%db%8c%da%a9-%d9%88%d8%b1%d9%82-%d9%82%d8%b1%d8%b5-10-%d8%b9%d8%af%d8%af%db%8c": {
+      "stock": true,
+      "price": 3620000.0
+    },
+    "%d8%a8%d8%b3%d8%aa%d9%87-30-%d8%b9%d8%af%d8%af%db%8c": {
+      "stock": true,
+      "price": 10850000.0
+    }
+  },
+  "https://iranzaminpetshop.com/product/vet-expert-cardioone/": {
+    "%d9%be%da%a9-%d9%82%d8%b1%d8%b5-90-%d8%b9%d8%af%d8%af%db%8c": {
+      "stock": false,
+      "price": 10380000.0
+    }
+  },
+  "https://iranzaminpetshop.com/product/vet-expert-arthrovet-complex/": {
+    "%d9%82%d9%88%d8%b7%db%8c-%d9%82%d8%b1%d8%b5-60-%d8%b9%d8%af%d8%af%db%8c": {
+      "stock": true,
+      "price": 15140000.0
+    }
   }
 }
