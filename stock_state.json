@@ -1638,5 +1638,21 @@
       "stock": true,
       "price": 9540000.0
     }
+  },
+  "https://iranzaminpetshop.com/product/hills-kidney-care-k-d-2/": {
+    "85%da%af%d8%b1%d9%85": {
+      "stock": true,
+      "price": 870000.0
+    },
+    "%d9%be%da%a9-12-%d8%b9%d8%af%d8%af%db%8c": {
+      "stock": false,
+      "price": 10440000.0
+    }
+  },
+  "https://petpars.com/product/hills-kd-cat-chicken-vegetable-stew-82g/": {
+    "(whole product)": {
+      "stock": true,
+      "price": null
+    }
   }
 }
