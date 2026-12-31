@@ -965,7 +965,7 @@
       "price": 8320000.0
     },
     "3": {
-      "stock": true,
+      "stock": false,
       "price": 14150000.0
     }
   },
@@ -1353,7 +1353,7 @@
   },
   "https://iranzaminpetshop.com/product/monge-hepatic/": {
     "(whole product)": {
-      "stock": true,
+      "stock": false,
       "price": 13200000.0
     }
   },
